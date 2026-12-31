@@ -1,0 +1,117 @@
+body {
+    margin: 0;
+    padding-bottom: 60px;
+    border-top: 2px solid #a3214f;
+    font-family: Arial, sans-serif;
+    color: #333;
+    text-align: center;
+}
+
+h1 {
+    margin: 0;
+    font-family: Georgia, serif;
+    font-size: 32px;
+    font-weight: normal;
+}
+
+.subtitle {
+    font-size: 11px;
+    font-weight: bold;
+    letter-spacing: 2px;
+    color: #555;
+}
+
+.line {
+    width: 114px;
+    height: 2px;
+    margin: 15px auto 72px;
+    background-color: #2d6fc4;
+}
+
+.faculty-list {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 26px;
+}
+
+.card {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    width: 186px;
+    height: 283px;
+    border-radius: 16px;
+    background: linear-gradient(#f0f7fd 102px, #fde3c3 102px);
+    box-shadow: 0 3px 10px rgba(0, 0, 0, 0.12);
+}
+
+img {
+    width: 106px;
+    height: 106px;
+    margin-top: 21px;
+    border-radius: 50%;
+}
+
+h2 {
+    margin: 12px 0 0;
+    font-size: 13px;
+    font-weight: normal;
+}
+
+.left {
+    align-self: flex-start;
+    padding-left: 19px;
+    text-align: left;
+    line-height: 19px;
+}
+
+.card p {
+    margin: 4px 0 0;
+    font-size: 9px;
+}
+
+.icons {
+    display: flex;
+    gap: 12px;
+    margin-top: 16px;
+}
+
+.icons span {
+    width: 26px;
+    height: 26px;
+    line-height: 26px;
+    border-radius: 50%;
+    color: white;
+    font-weight: bold;
+}
+
+.facebook {
+    background-color: #4267b2;
+}
+
+.twitter {
+    background-color: #1da1f2;
+}
+
+.instagram {
+    background-color: #e1306c;
+}
+
+button {
+    width: 94px;
+    height: 19px;
+    margin-top: 18px;
+    border: none;
+    border-radius: 10px;
+    background-color: black;
+    color: white;
+    font-size: 10px;
+    font-weight: bold;
+}
+
+.icons svg {
+    width: 15px;
+    height: 15px;
+    vertical-align: middle;
+}
